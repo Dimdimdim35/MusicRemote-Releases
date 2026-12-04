@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "status": "setup",
+  "channels": [
+    {
+      "channel": "stable",
+      "enabled": false,
+      "manifest": "stable.json"
+    },
+    {
+      "channel": "beta",
+      "enabled": false,
+      "manifest": "beta.json"
+    },
+    {
+      "channel": "development",
+      "enabled": false,
+      "manifest": "development.json"
+    }
+  ]
+}
